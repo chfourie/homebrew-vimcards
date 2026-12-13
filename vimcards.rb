@@ -5,12 +5,12 @@
 class Vimcards < Formula
   desc "A flashcard drill tool for learning Vim & Neovim keys."
   homepage "https://github.com/chfourie/vimcards"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
-    url "https://github.com/chfourie/vimcards/releases/download/v0.2.1/vimcards_0.2.1_macOS_all.tar.gz"
-    sha256 "81b514c2aa390ed45d7beb141affb6fe6199d96a3ba49ec585b0134d3055e567"
+    url "https://github.com/chfourie/vimcards/releases/download/v0.3.0/vimcards_0.3.0_macOS_all.tar.gz"
+    sha256 "1f54f959289512d4b28f276e7eef69f2486e577e67e973a84b7c82446128e2a2"
 
     define_method(:install) do
       bin.install "vimcards"
@@ -19,15 +19,15 @@ class Vimcards < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chfourie/vimcards/releases/download/v0.2.1/vimcards_0.2.1_linux_amd64.tar.gz"
-      sha256 "639cd81dd40f878c58dcb1452653b424592866d6d78b6bd58735a527d7a68e1f"
+      url "https://github.com/chfourie/vimcards/releases/download/v0.3.0/vimcards_0.3.0_linux_amd64.tar.gz"
+      sha256 "940110961879c21e1e4bb905a9730ddb4bf50e923aad9178b7e03c880a2c8060"
       define_method(:install) do
         bin.install "vimcards"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chfourie/vimcards/releases/download/v0.2.1/vimcards_0.2.1_linux_arm64.tar.gz"
-      sha256 "e58b55399b2fe501ef588bc447e9af4e216a823a5b84f063b0182cbd1b978960"
+      url "https://github.com/chfourie/vimcards/releases/download/v0.3.0/vimcards_0.3.0_linux_arm64.tar.gz"
+      sha256 "ceae634af292b5c39f168b3df6f85b7d0b98c66e7938bb084cddd881142933bd"
       define_method(:install) do
         bin.install "vimcards"
       end
